@@ -68,4 +68,179 @@ après avoir validé, la fenêtre suivante apparaît :
 
 ### **Modifier des attributs des données en sortie**
 
-En cliquant sur le bouton **General Parameters** <img width="50" alt="img1" src="https://user-images.githubusercontent.com/76110199/103703342-addce600-4fa7-11eb-9d4b-13507fb0510a.JPG">  du fichier des données en sortie, on peut modifier, ajouter, renommer, supprimer des attributs au niveau de la table de destination.
+En cliquant sur le bouton **General Parameters** <img width="50" alt="img1" src="https://user-images.githubusercontent.com/76110199/103703342-addce600-4fa7-11eb-9d4b-13507fb0510a.JPG">  du fichier des données en sortie, on peut modifier, ajouter, renommer, supprimer des attributs au niveau de la table de destination.****
+
+<div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/76110199/103703717-57bc7280-4fa8-11eb-820c-4abc07dc2a8d.JPG"></div>
+
+Ici l’utilisateur peut renseigner alors le nom du fichier de sortie. Dans l’onglet « User Attributes » on peut créer les champs du fichier de sortie.
+
+<div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/76110199/103703863-9d793b00-4fa8-11eb-90bb-32692168dc83.JPG"></div>
+
+
+### **Utilisation de l’inspector**.
+
+**-inspector:** Envoie des fonctionnalités à l'inspecteur de données FME pour affichage.
+
+Dans FME Workbench, l’utilisateur peut visualiser à tout moment du processus les données, en  insérant le Transformer "inspecteur"<img width="100" alt="img1" src="https://user-images.githubusercontent.com/76110199/103704185-2bedbc80-4fa9-11eb-9539-7ae5e9a0ff4b.JPG">. Pour cela il suffit d’ajouter l’Inspecteur” au canevas en tapant les premières lettres du Transformer pour afficher la liste des transformateurs FME dans la recherche d’ajout rapide. Un fenêtre comme celle-ci apparaît : 
+
+<div align=center><img width="1500" alt="img1" src="https://user-images.githubusercontent.com/76110199/103704381-7c651a00-4fa9-11eb-93d5-cb7f08167436.JPG"></div>
+
+Cet Inspector permet de lire tous les types de données et d’afficher des renseignements. Pour visualiser les données, l'utilisateur devra cliquer sur le bouton recherche(loupe) en vert et voilà ce que ça donne :
+
+<div align=center><img width="1500" alt="img1" src="https://user-images.githubusercontent.com/76110199/103704930-73287d00-4faa-11eb-8659-38de2899022d.JPG"></div>
+
+### -changement de système de coordonnées
+
+
+
+Pour l’instant la projection des fichiers de destination n’est pas encore défini ( not set)
+Il ne reste plus qu’à préciser le nouveau système de projection pour les données en sortie . Pour cela l’utilisateur doit double-cliquer sur le « Coordinate System » des fichiers de destination et choisir le type de projection. Si l'utilisateur  ne trouve pas le système de coordonnées désiré, il peut alors cliquer sur More Coordinate Systems pour trouver le système de coordonnées auquel il souhaite utiliser dans la liste que propose FME. 
+
+dans notre on a plus besoin de cliquer sur More Coordinate Systems car le système de coordonnées souhaité figure dans la fenêtre principale. Il ne reste qu'à le sélectionner et cliquer sur ok pour valider. 
+
+
+Ensuite, un simple clic sur   lancera le changement de projection. 
+Cependant il y une autre méthode pour changer le système de projection : l’utilisation du Transformer Reprojector (...)
+
+
+
+
+
+
+
+
+
+
+Exemple d’application sur des données 3D : utilisation d’un cityGML en entrée
+
+Qu’est un cityGML ?
+
+CityGML est un modèle de données normalisé ouvertes et un format basé sur XML pour le stockage et l'échange de modèles de villes 3D virtuelles. La particularité du CityGML est qu'il s'agit d'un modèle de ville sémantique qui contient des données d'attributs et de géométrie.  Pour plus de détails sur cityGML,(source: cliquez ici)
+
+
+cityGML (commune Poleymieux-au-Mont-d'Or ) to obj et 3ds
+
+Inspection des données dans FME Data Inspector : permet d’afficher et de visualiser les données. Pour cela, il suffit d'ouvrir le fichier CityGML avec FME Data Inspector ou de le glisser-déposer directement dans l’espace de travail. 
+
+visualisation des bâtiments de la commune de Poleymieux-au-Mont-d'Or avec FME Data Inspector
+
+Etape 1 : lecture  et écriture des données
+La démarche pour lire et écrire les données dans FME a été bien expliquée en  détail dans la première partie du tutoriel. 
+A l’ouverture de FME Workbench, en cliquant sur le bouton la fenêtre suivante
+s’ouvre :
+
+
+On sélectionne alors le format et les données sources (CityGML), ainsi que le format du
+fichier en écriture (OBJ).
+
+
+Ici l’utilisateur a le choix de  sélectionner le type de données qu’il souhaite utiliser dans son projet. Dans notre cas, on s'intéresse uniquement aux bâtiments (BuildingPart) de la commune. Puis  cliquer sur ok pour valider. Après validation, la fenêtre suivant apparaît : 
+
+
+
+
+
+
+Il suffit alors de lancer l’espace de travail  en cliquant sur le bouton   .
+FME lit les données en les décomptant. Voilà ce que ça donne :
+
+
+l
+ici on peut visualiser les erreurs dans le console
+
+
+
+
+
+
+
+
+
+
+Utilisation de quelques Transformer
+-Ajouter un Triangulator     
+
+Triangulator :  Découpe les géométries entrant dans le Transformer en triangles qui ressortent par le port Triangles. (Catégorie Opérateurs géométriques)
+
+Ajouter un GeometryFilter
+
+
+GeometryFilter a été utilisé pour filtrer les différents types de géométrie et choisir le type que l’on souhaite filtrer. Les types de géométrie sélectionnés et qui sont filtrés sortent par les ports (Area,  Surface, Solid). Dans notre on a que des géométries de type Solid dans le jeux de données en entrée. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Espace de travail terminé (CityGML to OBJ) : 
+
+
+
+
+Ouverture des Bâtiments sous Meshlab
+MeshLab est un logiciel libre de traitement de maillages 3D.
+
+
+ 
+ 
+ 
+Test sur des donnée 3D Tiles : 
+Nuage de points Lidar 2015 de la Métropole de Lyon 
+
+                                       CityGML to 3d 
+
+-GeometryFilter : notre Transformer montre qu’on que Area comme  type de géométries. 
+ 
+Espace de travail terminé (CityGML to 3d) :
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ouverture du fichier 3d lidar sous  Meshlab
+
+
+Affichage du Lidar 3d dans MeshLab
+
+
+Suivez cette vidéo pour une prise en main sous MeshLab
+
+
+Bibliographie 
+
+sur FME
+
+https://www.safe.com/
+https://docs.safe.com/fme/2020.2/html/FME_Desktop_Documentation/FME_Transformers/FME-Transformer-Reference-Guide.pdf
+https://docs.safe.com/fme/2020.2/html/FME_Desktop_Documentation/FME_Transformers/Transformers/triangulator.htm
+
+-sur Meshlab
+https://www.youtube.com/watch?v=t7D1WK8n1fA
+
+-sur Cesium
+https://www.safe.com/blog/2018/08/bring-2d-data-cesiumjs/
+https://www.safe.com/integrate/cesium-3d-tiles/
+http://osgl.ethz.ch/training/Tutorial_FME_Cesium_3D_Tiles.pdf
+https://github.com/CesiumGS/3d-tiles/releases/tag/1.0 
+ 
+Transformation de données géospatiales 3D en CityGML - un cas de Prague
+https://content.sciendo.com/configurable/contentpage/journals$002frgg$002f107$002f1$002
+farticle-p41.xml
+
