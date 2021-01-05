@@ -48,3 +48,24 @@ On clique sur **OK** pour valider.
 
 <div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/76110199/103699579-72d8b380-4fa3-11eb-82fa-c8db07c0b066.JPG"></div>
 
+Un simple clic sur l’un de ces deux boutons <img width="50" alt="img1" src="https://user-images.githubusercontent.com/76110199/103700597-ffd03c80-4fa4-11eb-83cc-349609d24573.JPG"> permet à FME de compter le nombre d’objets contenus dans le jeux de données en entrée.
+
+<div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/76110199/103700212-715bbb00-4fa4-11eb-9dbb-9bd615aadbef.JPG"></div>
+
+FME analyse alors les données et affiche leurs caractéristiques (source, projection,
+champs) dans l’onglet Workspace présent dans la partie gauche de l’interface.
+
+### **L’écriture des données (Writer)**
+
+Pour choisir le fichier de sortie, après traitement des données d’entrée,
+l’utilisateur devra cliquer sur le bouton « Writer » ou sur Ctrl+Alt+W. Il sélectionne le
+format (qui peut être différent du format d’entrée), ainsi que le répertoire de sortie.
+
+<div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/76110199/103701675-b97bdd00-4fa6-11eb-8733-5329417bd4a4.JPG"></div>
+
+après avoir validé, la fenêtre suivante apparaît : 
+<div align=center><img width="600" alt="img1" src="https://user-images.githubusercontent.com/76110199/103702424-f3e57a00-4fa6-11eb-9e2c-5dd36ded6d71.JPG"></div>
+
+### **Modifier des attributs des données en sortie**
+
+En cliquant sur le bouton **General Parameters** <img width="50" alt="img1" src="https://user-images.githubusercontent.com/76110199/103703342-addce600-4fa7-11eb-9d4b-13507fb0510a.JPG">  du fichier des données en sortie, on peut modifier, ajouter, renommer, supprimer des attributs au niveau de la table de destination.
