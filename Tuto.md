@@ -91,74 +91,66 @@ Cet Inspector permet de lire tous les types de données et d’afficher des rens
 
 ### -changement de système de coordonnées
 
-
+<div align=center><img width="700" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694378-2e491a00-4f9b-11eb-8150-4a0f1c4564b7.JPG"></div>
 
 Pour l’instant la projection des fichiers de destination n’est pas encore défini ( not set)
-Il ne reste plus qu’à préciser le nouveau système de projection pour les données en sortie . Pour cela l’utilisateur doit double-cliquer sur le « Coordinate System » des fichiers de destination et choisir le type de projection. Si l'utilisateur  ne trouve pas le système de coordonnées désiré, il peut alors cliquer sur More Coordinate Systems pour trouver le système de coordonnées auquel il souhaite utiliser dans la liste que propose FME. 
+Il ne reste plus qu’à préciser le nouveau système de projection pour les données en sortie . Pour cela l’utilisateur doit double-cliquer sur le « Coordinate System » des fichiers de destination et choisir le type de projection. Si l'utilisateur  ne trouve pas le système de coordonnées désiré, il peut alors cliquer sur _**More Coordinate Systems**_ pour trouver le système de coordonnées auquel il souhaite utiliser dans la liste que propose FME. 
+
+<div align=center><img width="700" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694379-2f7a4700-4f9b-11eb-80ac-83d711e36e1f.JPG"></div>
 
 dans notre on a plus besoin de cliquer sur More Coordinate Systems car le système de coordonnées souhaité figure dans la fenêtre principale. Il ne reste qu'à le sélectionner et cliquer sur ok pour valider. 
 
+<div align=center><img width="700" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694380-2f7a4700-4f9b-11eb-9377-106029c72722.JPG"></div>
 
-Ensuite, un simple clic sur   lancera le changement de projection. 
+Ensuite, un simple clic sur <img width="70" alt="img1" src="https://user-images.githubusercontent.com/76110199/103744926-e1972a80-4ffe-11eb-9019-6098c41fb300.JPG"> lancera le changement de projection. 
 Cependant il y une autre méthode pour changer le système de projection : l’utilisation du Transformer Reprojector (...)
 
+<div align=center><img width="700" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694381-3012dd80-4f9b-11eb-9515-04f305bd5ae2.JPG"></div>
 
 
+### Exemple d’application sur des données 3D: utilisation d’un cityGML en entrée
+
+## Qu’est un cityGML?
+
+CityGML est un modèle de données normalisé ouvertes et un format basé sur XML pour le stockage et l'échange de modèles de villes 3D virtuelles. La particularité du CityGML est qu'il s'agit d'un modèle de ville sémantique qui contient des données d'attributs et de géométrie.  Pour plus de détails sur cityGML,(source:https://www.ogc.org/standards/citygml)
+
+<div align=center><img width="1000" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694386-30ab7400-4f9b-11eb-9181-a7a0870ce553.JPG"></div>
+
+**cityGML** (commune Poleymieux-au-Mont-d'Or ) to **obj** et **3ds**
 
 
+**Inspection des données dans FME Data Inspector**: permet d’afficher et de visualiser les données. Pour cela, il suffit d'ouvrir le fichier CityGML avec FME Data Inspector ou de le glisser-déposer directement dans l’espace de travail. 
 
-
-
-
-
-Exemple d’application sur des données 3D : utilisation d’un cityGML en entrée
-
-Qu’est un cityGML ?
-
-CityGML est un modèle de données normalisé ouvertes et un format basé sur XML pour le stockage et l'échange de modèles de villes 3D virtuelles. La particularité du CityGML est qu'il s'agit d'un modèle de ville sémantique qui contient des données d'attributs et de géométrie.  Pour plus de détails sur cityGML,(source: cliquez ici)
-
-
-cityGML (commune Poleymieux-au-Mont-d'Or ) to obj et 3ds
-
-Inspection des données dans FME Data Inspector : permet d’afficher et de visualiser les données. Pour cela, il suffit d'ouvrir le fichier CityGML avec FME Data Inspector ou de le glisser-déposer directement dans l’espace de travail. 
+<div align=center><img width="1000" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694389-30ab7400-4f9b-11eb-9452-8709b9354b05.JPG"></div>
 
 visualisation des bâtiments de la commune de Poleymieux-au-Mont-d'Or avec FME Data Inspector
 
-Etape 1 : lecture  et écriture des données
+**Etape1**: lecture  et écriture des données
 La démarche pour lire et écrire les données dans FME a été bien expliquée en  détail dans la première partie du tutoriel. 
-A l’ouverture de FME Workbench, en cliquant sur le bouton la fenêtre suivante
+A l’ouverture de FME Workbench, en cliquant sur le bouton <img width="70" alt="img1" src="https://user-images.githubusercontent.com/76110199/103746367-49e70b80-5001-11eb-8f7e-d2a969359439.JPG">,la fenêtre suivante
 s’ouvre :
 
+<div align=center><img width="1000" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694392-31440a80-4f9b-11eb-9dca-9a5bd58515a2.JPG"></div>
 
 On sélectionne alors le format et les données sources (CityGML), ainsi que le format du
-fichier en écriture (OBJ).
+fichier en écriture (**OBJ**).
 
+<div align=center><img width="1000" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694395-31dca100-4f9b-11eb-87df-68121f40921b.JPG"></div>
 
-Ici l’utilisateur a le choix de  sélectionner le type de données qu’il souhaite utiliser dans son projet. Dans notre cas, on s'intéresse uniquement aux bâtiments (BuildingPart) de la commune. Puis  cliquer sur ok pour valider. Après validation, la fenêtre suivant apparaît : 
+Ici l’utilisateur a le choix de  sélectionner le type de données qu’il souhaite utiliser dans son projet. Dans notre cas, on s'intéresse uniquement aux bâtiments (_**BuildingPart**_) de la commune. Puis  cliquer sur **ok** pour valider. Après validation, la fenêtre suivant apparaît : 
 
-
-
-
+<div align=center><img width="1000" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694399-31dca100-4f9b-11eb-9d4e-b8b3aac8c4e4.JPG"></div>
 
 
 Il suffit alors de lancer l’espace de travail  en cliquant sur le bouton   .
 FME lit les données en les décomptant. Voilà ce que ça donne :
 
+<div align=center><img width="1000" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694401-32753780-4f9b-11eb-9daa-8f9c1fc33b6c.JPG"></div>
 
-l
 ici on peut visualiser les erreurs dans le console
 
-
-
-
-
-
-
-
-
-
-Utilisation de quelques Transformer
--Ajouter un Triangulator     
+### Utilisation de quelques Transformer
+**-Ajouter un Triangulator**     
 
 Triangulator :  Découpe les géométries entrant dans le Transformer en triangles qui ressortent par le port Triangles. (Catégorie Opérateurs géométriques)
 
@@ -223,24 +215,25 @@ Affichage du Lidar 3d dans MeshLab
 Suivez cette vidéo pour une prise en main sous MeshLab
 
 
-Bibliographie 
+## Bibliographie 
 
-sur FME
+### -sur FME
 
 https://www.safe.com/
 https://docs.safe.com/fme/2020.2/html/FME_Desktop_Documentation/FME_Transformers/FME-Transformer-Reference-Guide.pdf
+
 https://docs.safe.com/fme/2020.2/html/FME_Desktop_Documentation/FME_Transformers/Transformers/triangulator.htm
 
--sur Meshlab
+### -sur Meshlab
 https://www.youtube.com/watch?v=t7D1WK8n1fA
 
--sur Cesium
+### -sur Cesium
 https://www.safe.com/blog/2018/08/bring-2d-data-cesiumjs/
 https://www.safe.com/integrate/cesium-3d-tiles/
 http://osgl.ethz.ch/training/Tutorial_FME_Cesium_3D_Tiles.pdf
 https://github.com/CesiumGS/3d-tiles/releases/tag/1.0 
  
-Transformation de données géospatiales 3D en CityGML - un cas de Prague
+### Transformation de données géospatiales 3D en CityGML - un cas de Prague
 https://content.sciendo.com/configurable/contentpage/journals$002frgg$002f107$002f1$002
 farticle-p41.xml
 
