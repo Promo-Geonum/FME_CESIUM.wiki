@@ -151,68 +151,50 @@ ici on peut visualiser les erreurs dans le console
 
 ### Utilisation de quelques Transformer
 **-Ajouter un Triangulator**     
+<div align=center><img width="1000" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694403-34d79180-4f9b-11eb-8a29-39bcc49e53f9.JPG"></div>
 
-Triangulator :  Découpe les géométries entrant dans le Transformer en triangles qui ressortent par le port Triangles. (Catégorie Opérateurs géométriques)
+-Triangulator :  Découpe les géométries entrant dans le Transformer en triangles qui ressortent par le port _**Triangles**_. (Catégorie Opérateurs géométriques)
 
-Ajouter un GeometryFilter
+**Ajout d'un _GeometryFilter_**
 
-
-GeometryFilter a été utilisé pour filtrer les différents types de géométrie et choisir le type que l’on souhaite filtrer. Les types de géométrie sélectionnés et qui sont filtrés sortent par les ports (Area,  Surface, Solid). Dans notre on a que des géométries de type Solid dans le jeux de données en entrée. 
-
-
+<div align=center><img width="1000" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694405-34d79180-4f9b-11eb-809a-8a9f978e2216.JPG"></div>
 
 
+  -GeometryFilter a été utilisé pour filtrer les différents types de géométrie et choisir le type que l’on souhaite filtrer. Les types de géométrie sélectionnés et qui sont filtrés sortent par les ports (Area,  Surface, Solid). Dans notre on a que des géométries de type **Solid **dans le jeux de données en entrée. 
 
 
+Espace de travail terminé (**_CityGML to OBJ_**) : 
 
 
+<div align=center><img width="1500" alt="img1" src="https://user-images.githubusercontent.com/76110199/103755547-49a13d00-500e-11eb-878a-adfc02d5339d.PNG"></div>
 
+### Ouverture des Bâtiments sous Meshlab
+**MeshLab** est un logiciel libre de traitement de maillages 3D.
 
+ <div align=center><img width="1500" alt="img1" src="https://user-images.githubusercontent.com/76110199/103755803-b583a580-500e-11eb-9a12-1a6b92100a95.PNG"></div>
 
+## 3-Test sur des donnée 3D Tiles : 
+### Nuage de points Lidar 2015 de la **Métropole de Lyon** 
 
+                                       **CityGML to 3d**
 
-Espace de travail terminé (CityGML to OBJ) : 
+<div align=center><img width="1500" alt="img1" src="https://user-images.githubusercontent.com/76110199/103755803-b583a580-500e-11eb-9a12-1a6b92100a95.PNG"></div>
 
-
-
-
-Ouverture des Bâtiments sous Meshlab
-MeshLab est un logiciel libre de traitement de maillages 3D.
-
-
+### -GeometryFilter : notre Transformer montre qu’on que Area comme  type de géométries. 
  
+_**Espace de travail terminé (CityGML to 3d)**_ :
+
+<div align=center><img width="1500" alt="img1" src="https://user-images.githubusercontent.com/76110199/103755803-b583a580-500e-11eb-9a12-1a6b92100a95.PNG"></div>
  
- 
-Test sur des donnée 3D Tiles : 
-Nuage de points Lidar 2015 de la Métropole de Lyon 
+### Ouverture du fichier 3d lidar sous  Meshlab
 
-                                       CityGML to 3d 
-
--GeometryFilter : notre Transformer montre qu’on que Area comme  type de géométries. 
- 
-Espace de travail terminé (CityGML to 3d) :
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Ouverture du fichier 3d lidar sous  Meshlab
-
+<div align=center><img width="1500" alt="img1" src="https://user-images.githubusercontent.com/76110199/103694407-35702800-4f9b-11eb-89bb-98167d6184bd.JPG"></div>
 
 Affichage du Lidar 3d dans MeshLab
 
+<div align=center><img width="1500" alt="img1" src="https://user-images.githubusercontent.com/76110199/103756808-2a0b1400-5010-11eb-86c1-cf6a7542ff25.JPG"></div>
 
-Suivez cette vidéo pour une prise en main sous MeshLab
+Suivez cette vidéo(https://www.youtube.com/watch?v=t7D1WK8n1fA) pour une prise en main sous MeshLab
 
 
 ## Bibliographie 
